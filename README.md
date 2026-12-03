@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/MatyMeatBoy/SS2Recomp/releases/latest"><img src="https://img.shields.io/github/v/release/MatyMeatBoy/SS2Recomp?style=flat-square&color=d6a94a" alt="Latest release"></a>
   <a href="https://github.com/MatyMeatBoy/SS2Recomp/releases"><img src="https://img.shields.io/github/downloads/MatyMeatBoy/SS2Recomp/total?style=flat-square&color=335c9e" alt="Downloads"></a>
-  <a href="https://github.com/MatyMeatBoy/SS2Recomp/blob/master/LICENSE"><img src="https://img.shields.io/badge/license-MIT-586069?style=flat-square" alt="MIT license"></a>
+  <a href="https://github.com/MatyMeatBoy/SS2Recomp/blob/master/LICENSE"><img src="https://img.shields.io/badge/license-source--available-red?style=flat-square" alt="Source-available license"></a>
 </p>
 
 A static recompilation of **Shining Soul II (Europe, AU2P)** built on
@@ -124,5 +124,5 @@ private room credentials stay under ignored local directories.
 Built on [gbarecomp](https://github.com/mstan/gbarecomp),
 [recomp-ui](https://github.com/mstan/recomp-ui), and recomp-net. Game-specific
 research also uses [SS2Decomp](https://github.com/MatyMeatBoy/SS2Decomp).
-The application code is MIT-licensed; dependencies retain their own licenses.
+The application code is source-available (personal use only, no redistribution without written permission; see LICENSE); dependencies retain their own licenses.
 Shining Soul II and its assets belong to their respective rights holders.
